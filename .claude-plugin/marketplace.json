@@ -1,0 +1,14 @@
+{
+  "name": "motion-studio",
+  "description": "Arabic motion-graphics studio skills for Claude Code (Remotion).",
+  "owner": {
+    "name": "AI Solutions in Education (Mazenss7)"
+  },
+  "plugins": [
+    {
+      "name": "motion-studio",
+      "source": "./",
+      "description": "استديو الموشن العربي: مهارة الإنتاج و12 أسلوبا ومراجع الحركة وقائمة المراجعة."
+    }
+  ]
+}

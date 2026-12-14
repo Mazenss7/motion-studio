@@ -1,0 +1,4 @@
+interface:
+  display_name: "استديو الموشن"
+  short_description: "إنتاج فيديو موشن عربي بـ Remotion مع توقيت الصوت ومراجعة MP4"
+  default_prompt: "استخدم $motion-studio لإنشاء فيديو موشن جرافيك عربي داخل هذا المشروع."

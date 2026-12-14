@@ -1,0 +1,9 @@
+{
+  "name": "motion-studio",
+  "version": "1.0.0",
+  "description": "Arabic motion-graphics production with Remotion: narration timing, 12 visual styles, Prompt Motion references, QA checklist.",
+  "author": {
+    "name": "AI Solutions in Education"
+  },
+  "homepage": "https://github.com/Mazenss7/motion-studio"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "أساليب الموشن"
+  short_description: "12 أسلوبا بصريا لفيديو الموشن العربي ومراجع الحركة"
+  default_prompt: "استخدم $motion-styles لترشيح أسلوبين مناسبين لموضوع الفيديو."
